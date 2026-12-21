@@ -98,6 +98,13 @@ Rules:
 - To show a real screenshot or recording frame, add `data-shot="assets/img/NAME.webp"` to the `<article>`; it appears above the steps.
 - A card without a `.demo` list does not open a preview.
 
+## Resume
+
+- Last section, command `open resume.pdf`, the final unlock step. The dial reads its segment count from the number of steps, so adding a step needs no change to the SVG.
+- `assets/files/Vishesh_Jally_Resume.pdf` is the published PDF, with the phone number removed. `assets/img/resume-preview.webp` is its first page rendered at 960px wide.
+- The preview sits like a sheet of paper, tilted 2.5 degrees, and straightens and lifts on hover. Clicking it opens the PDF; the buttons download it or open it in a tab.
+- To update: replace the PDF, then regenerate the preview (`pdftoppm -r 200 -png FILE.pdf page`, resize to 960px wide, save as WebP). Check the new PDF for personal details before publishing.
+
 ## Page edges
 
 `html` has a solid sky colour and `overscroll-behavior-y: none`, so pulling past the top or bottom neither bounces nor exposes a white strip. Side effect: pull-to-refresh is disabled on mobile browsers.

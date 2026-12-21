@@ -45,6 +45,7 @@
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
+      <a href="#resume">Resume</a>
     </nav>
   </header>
 
@@ -61,7 +62,7 @@
           <circle class="dial-disc" r="198" />
           <circle class="dial-ticks" r="186" />
           <!-- One segment per unlock step; main.js fills #dial-progress as the visitor advances -->
-          <circle class="dial-track" r="152" pathLength="80" stroke-dasharray="9 1" transform="rotate(-90)" />
+          <circle id="dial-track" class="dial-track" r="152" pathLength="80" stroke-dasharray="9 1" transform="rotate(-90)" />
           <circle id="dial-progress" class="dial-progress" r="152" pathLength="80" stroke-dasharray="0 80" transform="rotate(-90)" />
           <circle class="dial-core" r="118" />
           <path id="dial-arc" d="M-94 0A94 94 0 0 0 94 0" fill="none" />
@@ -256,6 +257,27 @@
           and
           <a class="link" href="https://github.com/jvally" target="_blank" rel="noopener noreferrer">GitHub</a>.
         </p>
+      </div>
+    </section>
+
+    <!-- Resume: the PDF has the phone number removed. Replace both files to update it;
+         regenerate the preview with: pdftoppm -r 200 -png FILE.pdf page (then save as WebP, 960px wide) -->
+    <section id="resume" class="panel section reveal">
+      <h2 class="cmd"><span aria-hidden="true">open resume.pdf</span><span class="sr-only">Resume</span></h2>
+      <div class="body" data-unlock="open resume.pdf">
+        <div class="resume">
+          <a class="resume-sheet" href="assets/files/Vishesh_Jally_Resume.pdf" target="_blank" rel="noopener">
+            <img src="assets/img/resume-preview.webp" width="960" height="1242" loading="lazy"
+                 alt="Preview of Vishesh Jally's one-page resume" />
+          </a>
+          <div class="resume-side">
+            <p class="text-sm text-muted">The same history as this site, on one page.</p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a class="btn-primary" href="assets/files/Vishesh_Jally_Resume.pdf" download>Download PDF</a>
+              <a class="btn-ghost" href="assets/files/Vishesh_Jally_Resume.pdf" target="_blank" rel="noopener">Open in a tab</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>

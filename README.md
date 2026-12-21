@@ -10,6 +10,7 @@ Static personal site: HTML, Tailwind CSS 3 (compiled with the Tailwind CLI) and 
 | `src/input.css` | Tokens, sky, components (Tailwind source) |
 | `tailwind.config.js` | Maps tokens to Tailwind utilities |
 | `assets/js/boot.js`, `assets/js/main.js` | Navigation, motion, unlock game |
+| `assets/files/` | Published resume PDF (phone number removed) |
 | `assets/img/` | Cloud images; regenerate with `python3 src/clouds.py assets/img` (needs numpy and Pillow) |
 | `assets/css/styles.css` | Build output, committed so the site also renders when Pages serves the branch directly; run `npm run build` before committing style changes |
 | `dist/` | Deployable site, not committed |
