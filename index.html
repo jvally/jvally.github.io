@@ -135,11 +135,11 @@
           <article class="card card-hover sm:col-span-2">
             <header class="card-head">
               <h3 class="card-title">Paranoid Planner</h3>
-              <p class="card-date">Jul 2026 – Present</p>
+              <p class="card-date">May 2026 – Present</p>
             </header>
             <p class="card-body">A web-based study planner for NUS students that imports timetables from NUSMods and rewards finished work with gamified productivity points.</p>
             <ul class="card-list">
-              <li>Hardened JWT authentication: 15-minute access tokens, rotating server-revocable refresh tokens in httpOnly cookies, reuse detection, login rate limiting, and constant-time credential checks.</li>
+              <li>Redesigned the app's JWT authentication with 15-minute access tokens and rotating, server-revocable refresh tokens in httpOnly cookies, adding reuse detection, login rate limiting, and constant-time credential checks.</li>
               <li>Built a productivity points system that scores task completion by priority, workload, early completion, and daily streaks, recording each award in a PostgreSQL event log with transactional reversals and unit-tested scoring logic.</li>
               <li>Developed a NUSMods timetable import that validates a user's share link and fetches module details from the NUSMods API, replacing manual module entry.</li>
             </ul>
@@ -159,8 +159,8 @@
               <p class="card-date">Oct 2026 – Present</p>
             </header>
             <ul class="card-list">
-              <li>Black-box tested the login flow of Juice Shop's minified Angular frontend, using Chrome DevTools and Burp Suite to map the requests, tokens, and cookies exchanged with the server.</li>
-              <li>Reproduced the authenticated workflow as a Python <code class="font-mono text-text">requests.Session</code> script and published a write-up with findings, limitations, and reproducible test cases.</li>
+              <li>Traced the login flow of OWASP Juice Shop's minified Angular frontend with browser DevTools and Burp Suite, mapping requests, tokens, and cookies exchanged between client and server.</li>
+              <li>Reproduced the authenticated login workflow in Python with <code class="font-mono text-text">requests.Session</code> and documented the flow, findings, limitations, and reproducible test cases in a GitHub write-up.</li>
             </ul>
             <p class="card-stack">JavaScript · Python · Chrome DevTools · Burp Suite</p>
             <button type="button" class="card-preview" data-preview>Preview</button>
@@ -179,7 +179,7 @@
             </header>
             <p class="card-body">Built for the AMEX AI Hackathon 2026.</p>
             <ul class="card-list">
-              <li>Enforced least-privilege access for six AI agents using request-scoped, read-only MCP tools and server-side validation, with every action auditable.</li>
+              <li>Implemented six bounded AI agents with request-scoped, read-only MCP tools and server-side validation, enforcing least-privilege access and keeping every action auditable.</li>
               <li>Developed a travel recovery orchestrator that propagates flight cancellations through a dependency graph, with transactional execution and rollback compensation.</li>
             </ul>
             <p class="card-stack">React · Vite · FastAPI · Python · MCP · REST APIs</p>
@@ -194,7 +194,7 @@
 
           <article class="card card-hover" data-unlock="flag{un10n_s3lect}">
             <h3 class="card-title">Capture The Flag Competitions</h3>
-            <p class="card-body">Competed in the CSA Cyber Conquest CTF 2026 qualifiers and practise on TryHackMe, mostly on web security challenges: local file inclusion, SQL injection and cryptanalysis.</p>
+            <p class="card-body">Competed in the CSA Cyber Conquest CTF 2026 qualifiers and practised on TryHackMe, mostly on web security challenges: local file inclusion, SQL injection and cryptanalysis.</p>
             <a class="card-link" href="https://github.com/jvally/thmWriteUps" target="_blank" rel="noopener noreferrer">TryHackMe write-ups ↗</a>
             <p class="card-stack">Web security · LFI · SQL injection · Cryptanalysis</p>
             <button type="button" class="card-preview" data-preview>Preview</button>
@@ -230,7 +230,7 @@
               <p class="card-date">Expected May 2029</p>
             </header>
             <p class="entry-org">National University of Singapore</p>
-            <p class="card-body max-w-2xl text-muted">Relevant coursework: CS2040S Data Structures &amp; Algorithms, CS2100 Computer Organisation, CS2105 Introduction to Computer Networks.</p>
+            <p class="card-body max-w-2xl text-muted">Relevant coursework: CS1101S Programming Methodology I, CS2030S Programming Methodology II, CS2040S Data Structures &amp; Algorithms.</p>
           </li>
           <li>
             <header class="card-head">
@@ -239,7 +239,7 @@
             </header>
             <p class="entry-org">Singapore Armed Forces · Singapore</p>
             <ul class="card-list max-w-2xl">
-              <li>Analysed information and produced time-sensitive intelligence reports under strict deadlines; documented findings clearly for decision-makers.</li>
+              <li>Produced time-sensitive intelligence reports under strict deadlines to support downstream planning and decision-making.</li>
               <li>Coordinated concurrent taskings with structured documentation workflows, delivering accurate reports to stakeholders.</li>
             </ul>
           </li>
