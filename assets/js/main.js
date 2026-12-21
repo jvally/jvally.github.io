@@ -134,6 +134,7 @@
     root.classList.toggle('done', done());
     // The dial has one segment per step
     const arc = 80 / total;
+    $('#dial-track').setAttribute('stroke-dasharray', `${arc - 1} 1`);
     $('#dial-progress').setAttribute('stroke-dasharray', `${(arc - 1 + ' 1 ').repeat(unlocked)}0 80`);
     store('vj:unlocked', unlocked);
     store('vj:done', done() ? '1' : '0');

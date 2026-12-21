@@ -147,6 +147,11 @@
   .entries > li + li { @apply mt-7 border-t border-line/15 pt-7; }
   .entry-org { @apply mt-1 font-mono text-xs text-muted; }
   .contact-email { @apply link origin-left break-all text-2xl font-semibold sm:text-3xl; }
+  /* Resume: the page preview sits like a sheet of paper, tilted until hovered */
+  .resume { @apply grid items-center gap-8 sm:grid-cols-[minmax(0,17rem)_1fr]; }
+  .resume-sheet { @apply block max-w-[17rem] bg-white shadow-2xl transition duration-300 ease-out; rotate: -2.5deg; }
+  .resume-sheet img { @apply block h-auto w-full; }
+  .resume-sheet:hover, .resume-sheet:focus-visible { rotate: 0deg; transform: translateY(-6px) scale(1.03); }
   .footer { @apply relative z-10 mx-auto mt-10 flex flex-col items-center justify-between gap-4 py-8 text-sm text-muted sm:flex-row; width: min(100% - 2rem, 64rem); }
 }
 
