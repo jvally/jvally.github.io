@@ -6,7 +6,7 @@
   <!-- CSP: no inline scripts or styles. Add any new font, script or image host here or it is blocked. -->
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com;
-                 font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';
+                 font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.credly.com; connect-src 'self';
                  object-src 'none'; base-uri 'self'; form-action 'none';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
@@ -119,6 +119,18 @@
           <div>
             <h3 class="subhead">Off screen</h3>
             <p class="max-w-sm text-sm">Away from the screen I make things by hand: cardboard crafting and paper modeling.</p>
+          </div>
+          <!-- Credly badges: Credly's own embed page in a sandboxed iframe, without their embed.js script.
+               To add one, copy this <iframe> and swap in the badge id from Credly's share code. -->
+          <div class="sm:col-span-2">
+            <h3 class="subhead">Certifications</h3>
+            <div class="badges">
+              <iframe class="badge" src="https://www.credly.com/embedded_badge/e9085302-10d4-488b-bfe8-4c51e097b368"
+                      width="150" height="270" loading="lazy" title="Cisco Operating Systems Basics badge on Credly"
+                      sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+                      referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <a class="link mt-3 text-sm" href="https://www.credly.com/badges/e9085302-10d4-488b-bfe8-4c51e097b368" target="_blank" rel="noopener noreferrer">Verify on Credly ↗</a>
           </div>
         </div>
       </div>
