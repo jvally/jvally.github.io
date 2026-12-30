@@ -144,6 +144,8 @@
   .kv { @apply space-y-1.5 font-mono text-sm; }
   .kv > div { @apply flex gap-4; }
   .kv dt { @apply w-16 shrink-0 text-muted; }
+  .badges { @apply flex flex-wrap gap-4; }
+  .badge { @apply block shrink-0 border-0 bg-white; color-scheme: light; }
   .entries > li + li { @apply mt-7 border-t border-line/15 pt-7; }
   .entry-org { @apply mt-1 font-mono text-xs text-muted; }
   .contact-email { @apply link origin-left break-all text-2xl font-semibold sm:text-3xl; }

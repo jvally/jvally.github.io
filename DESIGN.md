@@ -105,6 +105,12 @@ Rules:
 - The preview sits like a sheet of paper, tilted 2.5 degrees, and straightens and lifts on hover. Clicking it opens the PDF; the buttons download it or open it in a tab.
 - To update: replace the PDF, then regenerate the preview (`pdftoppm -r 200 -png FILE.pdf page`, resize to 960px wide, save as WebP). Check the new PDF for personal details before publishing.
 
+## Certification badges
+
+- In About, under "Certifications". Each badge is Credly's own embed page (`https://www.credly.com/embedded_badge/<id>`) in a sandboxed iframe, 150 x 270, plus a "Verify on Credly" link.
+- Credly's `embed.js` is deliberately not used: it would mean allowing a third-party script in the CSP. Only `frame-src https://www.credly.com` is allowed.
+- To add a badge, copy the `<iframe class="badge">` and replace the id with the `data-share-badge-id` from Credly's share code.
+
 ## Page edges
 
 `html` has a solid sky colour and `overscroll-behavior-y: none`, so pulling past the top or bottom neither bounces nor exposes a white strip. Side effect: pull-to-refresh is disabled on mobile browsers.
@@ -113,7 +119,7 @@ Rules:
 
 - External links carry `target="_blank" rel="noopener noreferrer"`.
 - No `innerHTML`, no `eval`, no inline `<script>`, `<style>`, `style=""` or `onclick=""`. The CSP allows scripts and styles from files only. Setting `element.style` from script is allowed and is how the parallax works.
-- A new font, script or image host must be added to the CSP meta tag.
+- A new font, script, image or frame host must be added to the CSP meta tag. The only framed host is `www.credly.com`.
 - GitHub Actions in `.github/workflows/deploy.yml` are pinned to commit SHAs.
 - Known gaps: `frame-ancestors` cannot be set on GitHub Pages; the contact email is in plain text.
 
